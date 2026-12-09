@@ -14,8 +14,8 @@ You can use the StrongDM Terraform provider to configure and manage your StrongD
 
 For more detailed examples using the StrongDM provider and Amazon Web Services (AWS) or Microsoft Azure, check the following resources:
 
-* [Quick Start StrongDM with Terraform and AWS](https://www.strongdm.com/docs/automation/configuration-management-tools/terraform/quick-start-aws/)
-* [Quick Start StrongDM with Terraform and Azure](https://www.strongdm.com/docs/automation/configuration-management-tools/terraform/quick-start-azure/)
+* [Quick Start StrongDM with Terraform and AWS](https://docs.strongdm.com/admin/deployment/terraform/aws)
+* [Quick Start StrongDM with Terraform and Azure](https://docs.strongdm.com/admin/deployment/terraform/azure)
 
 ## Example Usage
 
