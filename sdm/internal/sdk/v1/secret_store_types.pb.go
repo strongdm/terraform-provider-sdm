@@ -44,7 +44,6 @@ type SecretStore struct {
 	unknownFields protoimpl.UnknownFields
 
 	// Types that are assignable to SecretStore:
-	//
 	//	*SecretStore_Aws
 	//	*SecretStore_AwsCertX_509
 	//	*SecretStore_ActiveDirectory

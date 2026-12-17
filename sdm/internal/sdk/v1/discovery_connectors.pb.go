@@ -670,7 +670,6 @@ type Connector struct {
 	unknownFields protoimpl.UnknownFields
 
 	// Types that are assignable to Cloud:
-	//
 	//	*Connector_Aws
 	//	*Connector_Azure
 	//	*Connector_Gcp

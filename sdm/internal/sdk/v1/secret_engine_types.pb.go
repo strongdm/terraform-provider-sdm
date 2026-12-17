@@ -44,7 +44,6 @@ type SecretEngine struct {
 	unknownFields protoimpl.UnknownFields
 
 	// Types that are assignable to SecretEngine:
-	//
 	//	*SecretEngine_ActiveDirectory
 	//	*SecretEngine_KeyValue
 	//	*SecretEngine_Mysql

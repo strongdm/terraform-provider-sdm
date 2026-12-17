@@ -1198,7 +1198,7 @@ The following arguments are supported by the Resource resource:
 	* `egress_filter` - (Optional) A filter applied to the routing logic to pin datasource to nodes.
 	* `name` - (Required) Unique human-readable name of the Resource.
 	* `oauth_auth_endpoint` - (Required) The OAuth 2.0 authorization endpoint URL.
-	* `oauth_register_endpoint` - (Required) The OAuth 2.0 dynamic client registration endpoint URL.
+	* `oauth_register_endpoint` - (Optional) The OAuth 2.0 dynamic client registration endpoint URL.
 	* `oauth_scopes` - (Optional) Space-separated list of OAuth scopes to request.
 	* `oauth_token_endpoint` - (Required) The OAuth 2.0 token endpoint URL.
 	* `port_override` - (Optional) The local port used by clients to connect to this resource. It is automatically generated if not provided on create and may be re-generated on update by specifying a value of -1.

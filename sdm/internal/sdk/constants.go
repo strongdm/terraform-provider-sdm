@@ -486,6 +486,7 @@ const (
 const (
 	QueryCategoryKubernetes  = "k8s"
 	QueryCategoryDatasources = "queries"
+	QueryCategoryLLM         = "llm"
 	QueryCategoryRDP         = "rdp"
 	QueryCategorySSH         = "ssh"
 	QueryCategoryWeb         = "web"
@@ -1191,6 +1192,7 @@ func ProviderIsValid(v string) bool {
 var AllQueryCategory = []string{
 	QueryCategoryKubernetes,
 	QueryCategoryDatasources,
+	QueryCategoryLLM,
 	QueryCategoryRDP,
 	QueryCategorySSH,
 	QueryCategoryWeb,

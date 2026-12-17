@@ -7535,7 +7535,7 @@ func resourceResource() *schema.Resource {
 						"oauth_register_endpoint": {
 							Type: schema.TypeString,
 
-							Required:    true,
+							Optional:    true,
 							Description: "The OAuth 2.0 dynamic client registration endpoint URL.",
 						},
 						"oauth_scopes": {

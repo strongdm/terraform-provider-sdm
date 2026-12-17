@@ -1192,7 +1192,6 @@ type AuthorizationPolicyRule struct {
 	unknownFields protoimpl.UnknownFields
 
 	// Types that are assignable to Kind:
-	//
 	//	*AuthorizationPolicyRule_PrincipalAll
 	//	*AuthorizationPolicyRule_PrincipalByIds
 	//	*AuthorizationPolicyRule_ResourcesAll
@@ -2040,7 +2039,6 @@ type AuthorizationPolicyLocationRule struct {
 	unknownFields protoimpl.UnknownFields
 
 	// Types that are assignable to Rule:
-	//
 	//	*AuthorizationPolicyLocationRule_Continent
 	//	*AuthorizationPolicyLocationRule_Country
 	//	*AuthorizationPolicyLocationRule_Subdivision
@@ -2476,7 +2474,6 @@ type AuthorizationPolicyTimeRule struct {
 	unknownFields protoimpl.UnknownFields
 
 	// Types that are assignable to Rule:
-	//
 	//	*AuthorizationPolicyTimeRule_DayOfWeek
 	//	*AuthorizationPolicyTimeRule_TimeOfDay
 	//	*AuthorizationPolicyTimeRule_Month
